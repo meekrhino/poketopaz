@@ -185,6 +185,12 @@
       "map": "MAP_ROUTE211",
       "x": 37,
       "y": 18
+    },
+    {
+      "id": "HEAL_LOCATION_ROUTE226",
+      "map": "MAP_ROUTE226",
+      "x": 45,
+      "y": 16
     }
   ]
 }

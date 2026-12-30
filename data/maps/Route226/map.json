@@ -15,8 +15,13 @@
   "connections": [
     {
       "map": "MAP_ROUTE212",
-      "offset": -5,
+      "offset": -3,
       "direction": "right"
+    },
+    {
+      "map": "MAP_CETACEA_TOWN",
+      "offset": 2,
+      "direction": "left"
     }
   ],
   "object_events": [],

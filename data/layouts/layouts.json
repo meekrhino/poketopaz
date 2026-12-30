@@ -6473,13 +6473,25 @@
       "id": "LAYOUT_ROUTE226",
       "name": "Route226_Layout",
       "width": 148,
-      "height": 32,
+      "height": 34,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_GeneralKirant",
-      "secondary_tileset": "gTileset_LaysanTown",
+      "secondary_tileset": "gTileset_CetaceaTown",
       "border_filepath": "data/layouts/Route226/border.bin",
       "blockdata_filepath": "data/layouts/Route226/map.bin"
+    },
+    {
+      "id": "LAYOUT_CETACEA_TOWN",
+      "name": "CetaceaTown_Layout",
+      "width": 36,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_GeneralKirant",
+      "secondary_tileset": "gTileset_CetaceaTown",
+      "border_filepath": "data/layouts/CetaceaTown/border.bin",
+      "blockdata_filepath": "data/layouts/CetaceaTown/map.bin"
     }
   ]
 }

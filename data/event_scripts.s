@@ -1272,3 +1272,5 @@ Script_RemoveTint::
 	.include "data/maps/Route213/scripts.inc"
 
 	.include "data/maps/Route226/scripts.inc"
+
+	.include "data/maps/CetaceaTown/scripts.inc"

@@ -1122,3 +1122,14 @@ const struct Tileset gTileset_LaysanTown =
     .metatileAttributes = gMetatileAttributes_LaysanTown,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_CetaceaTown =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_CetaceaTown,
+    .palettes = gTilesetPalettes_CetaceaTown,
+    .metatiles = gMetatiles_CetaceaTown,
+    .metatileAttributes = gMetatileAttributes_CetaceaTown,
+    .callback = NULL,
+};
