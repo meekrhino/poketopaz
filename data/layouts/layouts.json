@@ -6485,7 +6485,7 @@
       "id": "LAYOUT_CETACEA_TOWN",
       "name": "CetaceaTown_Layout",
       "width": 36,
-      "height": 36,
+      "height": 43,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_GeneralKirant",

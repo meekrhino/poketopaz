@@ -20,7 +20,7 @@
     },
     {
       "map": "MAP_CETACEA_TOWN",
-      "offset": 2,
+      "offset": -5,
       "direction": "left"
     }
   ],
