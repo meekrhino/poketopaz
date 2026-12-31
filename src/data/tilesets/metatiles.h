@@ -291,3 +291,6 @@ const u16 gMetatileAttributes_LaysanTown[] = INCBIN_U16("data/tilesets/secondary
 
 const u16 gMetatiles_CetaceaTown[] = INCBIN_U16("data/tilesets/secondary/cetacea_town/metatiles.bin");
 const u16 gMetatileAttributes_CetaceaTown[] = INCBIN_U16("data/tilesets/secondary/cetacea_town/metatile_attributes.bin");
+
+const u16 gMetatiles_CetaceaInside[] = INCBIN_U16("data/tilesets/secondary/cetacea_inside/metatiles.bin");
+const u16 gMetatileAttributes_CetaceaInside[] = INCBIN_U16("data/tilesets/secondary/cetacea_inside/metatile_attributes.bin");

@@ -1274,3 +1274,31 @@ Script_RemoveTint::
 	.include "data/maps/Route226/scripts.inc"
 
 	.include "data/maps/CetaceaTown/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House1_1F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House1_2F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House2_1F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House3_2F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House2_2F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_CornerHouse/scripts.inc"
+
+	.include "data/maps/CetaceaTown_TinyHouse1/scripts.inc"
+
+	.include "data/maps/CetaceaTown_House3_1F/scripts.inc"
+
+	.include "data/maps/CetaceaTown_SmallHouse/scripts.inc"
+
+	.include "data/maps/CetaceaTown_TinyHouse2/scripts.inc"
+
+	.include "data/maps/CetaceaTown_HorseshoeHouse/scripts.inc"
+
+	.include "data/maps/CetaceaTown_PokemonCenter/scripts.inc"
+
+	.include "data/maps/CetaceaTown_Mart/scripts.inc"
+
+	.include "data/maps/CetaceaTown_CalmingCenter/scripts.inc"

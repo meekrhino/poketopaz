@@ -11,6 +11,8 @@
     "gMapGroup_IndoorMistvale",
     "gMapGroup_IndoorRoothaven",
     "gMapGroup_IndoorHollowlog",
+    "gMapGroup_IndoorLaysan",
+    "gMapGroup_IndoorCetacea",
     "gMapGroup_Dungeons",
     "gMapGroup_IndoorPetalburg",
     "gMapGroup_IndoorSlateport",
@@ -152,6 +154,23 @@
     "HollowlogCity_SpecialtyShop",
     "HollowlogCity_Speakeasy",
     "HollowlogCity_Mart"
+  ],
+  "gMapGroup_IndoorLaysan": [],
+  "gMapGroup_IndoorCetacea": [
+    "CetaceaTown_House1_1F",
+    "CetaceaTown_House1_2F",
+    "CetaceaTown_TinyHouse1",
+    "CetaceaTown_TinyHouse2",
+    "CetaceaTown_HorseshoeHouse",
+    "CetaceaTown_CornerHouse",
+    "CetaceaTown_House2_1F",
+    "CetaceaTown_House2_2F",
+    "CetaceaTown_House3_1F",
+    "CetaceaTown_House3_2F",
+    "CetaceaTown_SmallHouse",
+    "CetaceaTown_PokemonCenter",
+    "CetaceaTown_Mart",
+    "CetaceaTown_CalmingCenter"
   ],
   "gMapGroup_Dungeons": [
     "ChartreeForest",

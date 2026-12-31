@@ -1,0 +1,35 @@
+{
+  "id": "MAP_CETACEA_TOWN_HOUSE3_1F",
+  "name": "CetaceaTown_House3_1F",
+  "layout": "LAYOUT_CETACEA_TOWN_HOUSE3_1F",
+  "music": "MUS_FALLARBOR",
+  "region_map_section": "MAPSEC_ABANDONED_SHIP",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 13,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_CETACEA_TOWN_HOUSE3_2F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 6,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_CETACEA_TOWN",
+      "dest_warp_id": "7"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

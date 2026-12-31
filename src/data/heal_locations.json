@@ -191,6 +191,12 @@
       "map": "MAP_ROUTE226",
       "x": 45,
       "y": 16
+    },
+    {
+      "id": "HEAL_LOCATION_CETACEA_TOWN",
+      "map": "MAP_CETACEA_TOWN",
+      "x": 16,
+      "y": 23
     }
   ]
 }
